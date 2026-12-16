@@ -442,7 +442,7 @@ header {
 }
 
 
-/* ---------- FOOTER ---------- */
+/* FOOTER */
 footer {
   background-color: var(--green);
   color: var(--cream);
@@ -458,7 +458,7 @@ footer p {
 }
 
 
-/* ---------- PHONES (screens 700px wide or smaller) ---------- */
+/* FOR PHONES (screens 700px wide or smaller) */
 @media (max-width: 700px) {
 
   .container {
@@ -497,7 +497,6 @@ footer p {
     cursor: pointer;
   }
 
-  /* the menu is hidden until you press the button (JavaScript adds "open") */
   #menu {
     display: none;
     flex-direction: column;
@@ -510,7 +509,7 @@ footer p {
     display: flex;
   }
 
-  /* bookmarks become wide colored bars */
+  /* bookmarks into wide colored bars */
   .bookmark {
     justify-content: flex-start;
     align-items: center;
@@ -532,7 +531,7 @@ footer p {
     margin-top: 0;
   }
 
-  /* buttons: wide and one under the other */
+  /* wider buttons */
   .button {
     display: block;
     margin-bottom: 12px;
@@ -548,7 +547,7 @@ footer p {
     padding: 32px 0 40px 0;
   }
 
-  /* homepage: the three cards one under the other */
+  /* three cards on homepage */
   .route {
     padding: 40px 0 48px 0;
   }
@@ -622,7 +621,7 @@ footer p {
     display: block;
   }
 
-  /* the three photos become a row you swipe sideways */
+  /* the three photos become a row that swipe sideways */
   .photos {
     justify-content: flex-start;
     gap: 12px;
