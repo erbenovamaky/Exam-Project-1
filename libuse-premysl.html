@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Libuše and Přemysl | Legend Hunt Prague</title>
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body class="body-font">
+
+  <!-- HEADER: logo + bookmark menu -->
+  <header>
+    <div class="container header-box">
+      <a href="index.html" class="logo heading-font">Legend Hunt Prague</a>
+
+      <!-- only for phones -->
+      <button id="menu-button" onclick="toggleMenu()">&#9776;</button>
+
+      <nav id="menu">
+        <a href="index.html" class="bookmark bookmark-home">Home</a>
+        <a href="vodnik-kabourek.html" class="bookmark bookmark-vodnik">Vodník Kabourek</a>
+        <a href="golem.html" class="bookmark bookmark-golem">Golem</a>
+        <a href="libuse-premysl.html" class="bookmark bookmark-libuse current">Libuše and Přemysl</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE TITLE -->
+  <section class="page-title dark">
+    <div class="container">
+      <p class="eyebrow">3 / 3 · Vyšehrad</p>
+      <h1 class="heading-font title-big">Libuše and Přemysl</h1>
+      <p class="tagline">The prophetess queen and the plowman who founded a dynasty</p>
+    </div>
+  </section>
+
+  <main class="statue-main">
+    <div class="container">
+
+      <!-- THREE PHOTOS + FACTS CARD -->
+      <div class="top-row">
+        <div class="photos">
+          <img class="photo" src="images/Libuse1.jpg" alt="Stone statue group of Libuše and Přemysl in the Vyšehrad gardens">
+          <img class="photo photo-lower" src="images/Libuse2.jpg" alt="The Libuše and Přemysl statue from another angle">
+          <img class="photo" src="images/Libuse3.jpg" alt="The Libuše and Přemysl statue and the park around it">
+        </div>
+
+        <div class="facts facts-amber">
+          <h2 class="heading-font facts-title">Statue facts</h2>
+          <p class="fact"><span class="fact-label fact-libuse">Address</span><span>Vyšehradské sady, 128 00 Praha 2 - Vyšehrad - <a href="https://maps.app.goo.gl/ShF1eD1RGziT3P2WA" target="_blank">Google Maps</a></span></p>
+          <p class="fact"><span class="fact-label fact-libuse">Year</span><span>1889-1897 (moved to Vyšehrad in 1977)</span></p>
+          <p class="fact"><span class="fact-label fact-libuse">Artist</span><span>Josef Václav Myslbek</span></p>
+          <p class="fact"><span class="fact-label fact-libuse">Material</span><span>Sandstone</span></p>
+        </div>
+      </div>
+
+      <!-- LEGEND -->
+      <div class="legend">
+        <div class="legend-buttons">
+          <button id="short-button" class="legend-button active" onclick="showShort()">SHORT VERSION</button>
+          <button id="full-button" class="legend-button" onclick="showFull()">FULL LEGEND</button>
+        </div>
+
+        <div id="short-legend">
+          <p>When Libuše became the mythical queen of Bohemia after her father Krok passed away, she ruled in her own, softer way, with women and men being equal. However, once the people started demanding a man ruler instead, she was forced to find a husband, who would become the king. Standing on the rocky edge of Vyšehrad, she foretold the greatness of Prague, its name and also where her future husband lives. She sent her white horse followed by her messengers to go find a simple farmer Přemysl Oráč working on his field, who became her husband and the Bohemian king. His harsh rule led to women being oppressed, which escalated to a war between men and women.</p>
+        </div>
+
+        <div id="full-legend">
+          <p>After a mythical ruler Krok died, his wise youngest daughter Libuše, who was gifted with prophecy, became the ruler, and settled at Vyšehrad castle above Vltava river. One day, two men came to her with a land dispute, which she also settled for them. However, when the man who lost the pasture insulted her for being a female ruler, Libuše announced she would name her husband and Bohemia's new king. Standing on the rocky edge of Vyšehrad, she predicted the greatness of Prague, its name and also where her future husband lives. Then she sent messengers guided by her white horse to the village of Stadice, where they found Přemysl Oráč plouging his field. After hearing the news, he stuck his hazel rod into the ground, that magically sprouted into three branches, from which only one grew fully - fortelling his dynasty.  He then packed his old shoes to keep as a memory of his humble origins and rode with the crowd to Vyšehrad, where he and Libuše got married in a three-day ceremony to rule Bohemia together.</p>
+          <p>So Libuše announced that she would name a husband who would become the new prince. She sent messengers behind her white horse, and the horse led them to the village of Stadice, where a farmer named Přemysl was plowing his field. He stuck his hazel rod into the ground, and it grew into three branches, of which only one kept growing, a sign of his future dynasty. He kept his old shoes as a reminder of his humble roots and rode to Vyšehrad, where he and Libuše were married.</p>
+          <p>This story continues way further when the Czech women decided to stand up for themselves and fight back. Their reaction was first taken as a joke by the men, but once the women set up their own military camp and started training, a war between men and women started (called the Maidens’ War). The women utilized real war tactics as much as their charm and feminine wiles, leading to catching the men off guard just before the slaughter began with the women eventually losing despite of winning many battles in the process.</p>
+        </div>
+
+        <p class="sources">Sources: <a href="https://prague.eu/en/about-libuse-and-premysl/" target="_blank">Prague City Tourism (n.d.)</a> “About Libuše and Přemysl”; <a href="https://www.czechcenter.org/blog/prophecies-of-libuse" target="_blank">Lemons (2021)</a> “Prophecies of Libuše”, Czech Center Museum Houston; <a href="https://www.prazskepovesti.cz/o-zalozeni-prahy/" target="_blank">Pražské pověsti (n.d.)</a> .</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- END OF THE TRAIL -->
+  <section class="next-band dark">
+    <div class="container next-box">
+      <div>
+        <p class="eyebrow">Trail complete · 3 / 3</p>
+        <h2 class="heading-font title-medium">You've met all three legends</h2>
+      </div>
+      <div class="next-buttons">
+        <a href="index.html" class="button button-amber">Back to the start</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>A school project about Prague's folklore statues. Sources are listed on each page.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
