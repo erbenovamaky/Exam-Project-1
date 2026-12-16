@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vodník Kabourek | Legend Hunt Prague</title>
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body class="body-font">
+
+  <!-- HEADER: logo + bookmark menu -->
+  <header>
+    <div class="container header-box">
+      <a href="index.html" class="logo heading-font">Legend Hunt Prague</a>
+
+      <!-- only for phones -->
+      <button id="menu-button" onclick="toggleMenu()">&#9776;</button>
+
+      <nav id="menu">
+        <a href="index.html" class="bookmark bookmark-home">Home</a>
+        <a href="vodnik-kabourek.html" class="bookmark bookmark-vodnik current">Vodník Kabourek</a>
+        <a href="golem.html" class="bookmark bookmark-golem">Golem</a>
+        <a href="libuse-premysl.html" class="bookmark bookmark-libuse">Libuše and Přemysl</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE TITLE -->
+  <section class="page-title dark">
+    <div class="container">
+      <p class="eyebrow">1 / 3 · Kampa</p>
+      <h1 class="heading-font title-big">Vodník Kabourek</h1>
+      <p class="tagline">The pipe-smoking water goblin of the Devil's Stream</p>
+    </div>
+  </section>
+
+  <main class="statue-main">
+    <div class="container">
+
+      <!-- THREE PHOTOS + FACTS CARD -->
+      <div class="top-row">
+        <div class="photos">
+          <img class="photo" src="images/Kabourek1.jpg" alt="Wooden statue of Kabourek, a green water goblin, sitting on a dock">
+          <img class="photo photo-lower" src="images/Kabourek2.jpg" alt="The old mill wheel next to the Čertovka stream">
+          <img class="photo" src="images/Kabourek3.jpg" alt="Close-up of the statue with its hat and pipe">
+        </div>
+
+        <div class="facts facts-olive">
+          <h2 class="heading-font facts-title">Statue facts</h2>
+          <p class="fact"><span class="fact-label fact-kabourek">Address</span><span>Můstek na Čertovce, Hroznová 489, 118 00 Malá Strana - <a href="https://maps.app.goo.gl/uEZwG8VAmEwzv5r46" target="_blank">Google Maps</a></span></p>
+          <p class="fact"><span class="fact-label fact-kabourek">Year</span><span>2010</span></p>
+          <p class="fact"><span class="fact-label fact-kabourek">Artist</span><span>Josef Nálepa</span></p>
+          <p class="fact"><span class="fact-label fact-kabourek">Material</span><span>Wood</span></p>
+        </div>
+      </div>
+
+      <!-- LEGEND -->
+      <div class="legend">
+        <div class="legend-buttons">
+          <button id="short-button" class="legend-button active" onclick="showShort()">SHORT VERSION</button>
+          <button id="full-button" class="legend-button" onclick="showFull()">FULL LEGEND</button>
+        </div>
+
+        <div id="short-legend">
+          <p>Kabourek once used to be an ordinary Prague citizen who loved his beer. However, one night he fell into the Čertovka (Devil's Stream), drowned, and came back as a vodník.</p>
+          <p>Today he sits by the old mill wheel at Kampa, still smoking his pipe, and is said to thank passersby who buy him a beer by giving them fresh fish.</p>
+        </div>
+
+        <div id="full-legend">
+          <p>Kabourek used to be an ordinary Prague citizen who loved his beer. However, one night he fell into the Čertovka (Devil's Stream), drowned, and came back as a vodník.</p>
+          <p>He remained friendly and social, and pub owners felt honored by his visits and even kept a bucket of water in the corner for him. He is said to keep the souls of drowned people in clay pots on the riverbed. Today he rarely visits pubs because music, radios and televisions are too noisy for him. Instead he wanders around Kampa asking passersby for a beer and thanking them with fresh fish.</p>
+          <p>In Czech legends, a vodník (water sprite) is a river creature with gills, green skin and hair. He is usually portrayed sitting on a stump smoking a pipe. His coat tail must stay wet at all times, otherwise he will die. So some pubs leave a bucket of water for him. Vodníci love beer. Some are harmless, while others drown people who enter their waters and keep their souls in jars underwater as trophies. Fishermen traditionally paid them with a pinch of tobacco in return for fish. It is said that there are around forty vodníci living in the Vltava river, among them Pivoda near Vyšehrad, Purkrabek near Kampa, Pakit in the Castle fountains and Kabourek at the Čertovka water wheel.</p>
+        </div>
+
+        <p class="sources">Sources: <a href="https://vsuete.com/monument-to-the-water-man/" target="_blank">Elena (2022)</a>, "Monument to the water man", Monuments reveal; <a href="https://publicartaroundtheworld.com/public-art-in-czech-republic/public-art-in-prague/kabourek-statue/" target="_blank">Public Art Around The World (2018)</a>, "Kabourek statue".</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- NEXT STATUE -->
+  <section class="next-band dark">
+    <div class="container next-box">
+      <div>
+        <p class="eyebrow">Next statue · 12 min walk</p>
+        <h2 class="heading-font title-medium">Golem</h2>
+      </div>
+      <div class="next-buttons">
+        <a href="golem.html" class="button button-amber">Next statue</a>
+        <a href="index.html#route" class="button button-outline">Back to the route</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>A school project about Prague's folklore statues. Sources are listed on each page.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
