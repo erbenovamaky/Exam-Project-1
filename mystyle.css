@@ -1,0 +1,656 @@
+/* 2 fonts from google fonts */
+@import url("https://fonts.googleapis.com/css2?family=Metamorphous&family=Nunito:wght@400;700&display=swap");
+
+/* colors with custom names*/
+:root {
+  --green: #274843;
+  --olive: #8F8A50;
+  --brown: #6A4030;
+  --amber: #E8A000;
+  --cream: #FFF3D6;
+  --card: #FFFAEB;
+  --text: #222222;
+}
+
+
+/* GENERAL */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cream);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* fonts */
+.heading-font {
+  font-family: "Metamorphous", serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.body-font {
+  font-family: "Nunito", sans-serif;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+p {
+  margin: 0 0 16px 0;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+/* titles */
+.title-big {
+  font-size: 48px;
+  margin-bottom: 24px;
+}
+
+.title-medium {
+  font-size: 40px;
+}
+
+.title-small {
+  font-size: 24px;
+  color: var(--green);
+  margin: 24px 0 12px 0;
+}
+
+/* eyebrow text, and other */
+.eyebrow {
+  color: var(--amber);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.dark {
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+
+
+/* HEADER AND BOOKMARKS */
+header {
+  background-color: var(--cream);
+}
+
+.header-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 96px;
+}
+
+.logo {
+  font-size: 28px;
+  color: var(--green);
+  text-decoration: none;
+  margin-top: 30px;
+}
+
+#menu {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+#menu-button {
+  display: none;
+}
+
+.bookmark {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 104px;
+  height: 72px;
+  padding: 0 8px 22px 8px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.2;
+  text-decoration: none;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
+}
+
+.current {
+  height: 92px;
+  padding-bottom: 28px;
+}
+
+.bookmark:hover {
+  margin-top: 6px;
+}
+
+.bookmark-home {
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+.bookmark-vodnik {
+  background-color: var(--olive);
+  color: var(--text);
+}
+
+.bookmark-golem {
+  background-color: var(--brown);
+  color: var(--cream);
+}
+
+.bookmark-libuse {
+  background-color: var(--amber);
+  color: var(--text);
+}
+
+
+/* BUTTONS */
+.button {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button-amber {
+  background-color: var(--amber);
+  color: var(--text);
+}
+
+.button-amber:hover {
+  background-color: #F5B528;
+}
+
+.button-outline {
+  border-color: var(--cream);
+  color: var(--cream);
+}
+
+.button-outline:hover {
+  background-color: var(--cream);
+  color: var(--green);
+}
+
+.read-link {
+  display: inline-block;
+  border-bottom: 3px solid var(--amber);
+  color: var(--green);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+/* HOMEPAGE */
+.hero {
+  padding: 45px 0 70px 0;
+}
+
+.intro {
+  max-width: 700px;
+}
+
+.ready {
+  font-size: 20px;
+  margin: 32px 0;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.route {
+  padding: 72px 0 80px 0;
+}
+
+.route .title-medium {
+  color: var(--green);
+  margin-bottom: 56px;
+}
+
+/* statue cards */
+.route-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.route-card {
+  width: 25%;
+}
+
+.card-photo {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.walk {
+  width: 12.5%;
+  height: 28px;
+  margin-top: 18%;
+  border-bottom: 3px dotted var(--brown);
+  color: var(--brown);
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* for phones */
+.trail-step {
+  display: none;
+}
+
+.align-center {
+  text-align: center;
+}
+
+.align-right {
+  text-align: right;
+}
+
+.brown-band {
+  background-color: var(--brown);
+  color: var(--cream);
+  padding: 56px 0;
+}
+
+.band-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brown-band p {
+  margin: 8px 0 0 0;
+}
+
+
+/* STATUE PAGES */
+.page-title {
+  padding: 48px 0 56px 0;
+}
+
+.tagline {
+  font-size: 18px;
+  margin: 0;
+}
+
+.statue-main {
+  padding: 56px 0;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* photos */
+.photos {
+  display: flex;
+  justify-content: space-between;
+  width: 68%;
+}
+
+.photo {
+  width: 31%;
+  border-radius: 16px;
+}
+
+/* middle photo */
+.photo-lower {
+  margin-top: 48px;
+}
+
+/* the facts card */
+.facts {
+  width: 29%;
+  padding: 24px;
+  background-color: var(--card);
+  border-top: 8px solid var(--olive);
+  border-radius: 16px;
+}
+
+.facts-brown {
+  border-top-color: var(--brown);
+}
+
+.facts-amber {
+  border-top-color: var(--amber);
+}
+
+.facts-title {
+  font-size: 20px;
+  color: var(--green);
+  margin-bottom: 16px;
+}
+
+.fact {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.fact-label {
+  width: 70px;
+  flex-shrink: 0;
+  font-weight: bold;
+}
+
+.fact-kabourek {
+  color: var(--olive)
+}
+
+.fact-golem {
+  color: var(--brown);
+}
+
+.fact-libuse {
+  color: var(--amber)
+}
+
+.fact a {
+  color: var(--green);
+  font-weight: bold;
+}
+
+/* short / full legend */
+.legend {
+  margin-top: 56px;
+}
+
+.legend-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.legend-button {
+  padding: 12px 24px;
+  border: 2px solid var(--green);
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--green);
+  font-family: "Nunito", sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.active {
+  background-color: var(--green);
+  color: var(--cream);
+}
+
+/* javascript */
+
+#short-legend,
+#full-legend {
+  max-width: 700px;
+}
+
+#full-legend {
+  display: none;
+}
+
+
+.sources {
+  max-width: 700px;
+  margin-top: 32px;
+  font-size: 13px;
+  color: var(--brown);
+}
+
+.sources a {
+  color: var(--brown);
+}
+
+.next-band {
+  padding: 56px 0;
+}
+
+.next-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.next-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+
+/* ---------- FOOTER ---------- */
+footer {
+  background-color: var(--green);
+  color: var(--cream);
+  border-top: 1px solid #3B6159;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+footer p {
+  margin: 0;
+}
+
+
+/* ---------- PHONES (screens 700px wide or smaller) ---------- */
+@media (max-width: 700px) {
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .title-big {
+    font-size: 32px;
+  }
+
+  .title-medium {
+    font-size: 28px;
+  }
+
+  /* header: logo on the left, menu button on the right */
+  .header-box {
+    flex-wrap: wrap;
+    min-height: 72px;
+  }
+
+  .logo {
+    font-size: 20px;
+    margin-top: 22px;
+  }
+
+  #menu-button {
+    display: block;
+    width: 52px;
+    height: 68px;
+    padding: 0 0 18px 0;
+    border: none;
+    background-color: var(--green);
+    color: var(--cream);
+    font-size: 24px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
+    cursor: pointer;
+  }
+
+  /* the menu is hidden until you press the button (JavaScript adds "open") */
+  #menu {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    padding-bottom: 12px;
+  }
+
+  #menu.open {
+    display: flex;
+  }
+
+  /* bookmarks become wide colored bars */
+  .bookmark {
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: 56px;
+    padding: 0 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    clip-path: none;
+  }
+
+  .current {
+    height: 56px;
+    padding-bottom: 0;
+    text-decoration: underline;
+  }
+
+  .bookmark:hover {
+    margin-top: 0;
+  }
+
+  /* buttons: wide and one under the other */
+  .button {
+    display: block;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  .hero-buttons,
+  .next-buttons {
+    display: block;
+  }
+
+  .hero {
+    padding: 32px 0 40px 0;
+  }
+
+  /* homepage: the three cards one under the other */
+  .route {
+    padding: 40px 0 48px 0;
+  }
+
+  .route .title-medium {
+    margin-bottom: 32px;
+  }
+
+  .route-row {
+    display: block;
+  }
+
+  .route-card {
+    width: 100%;
+  }
+
+  .align-center,
+  .align-right {
+    text-align: left;
+  }
+
+  .walk {
+    display: none;
+  }
+
+  /* dotted line + walking time between the cards */
+  .trail-step {
+    display: block;
+    margin: 20px 0 28px 0;
+    color: var(--brown);
+    font-weight: bold;
+    text-align: center;
+  }
+
+  .trail-step p {
+    margin: 0;
+  }
+
+  .dotted {
+    width: 0;
+    height: 36px;
+    margin: 8px auto;
+    border-left: 3px dotted var(--brown);
+  }
+
+  .brown-band,
+  .next-band {
+    padding: 40px 0;
+  }
+
+  .band-box,
+  .next-box {
+    display: block;
+  }
+
+  .band-box .button,
+  .next-buttons {
+    margin-top: 24px;
+  }
+
+  /* statue pages */
+  .page-title {
+    padding: 32px 0 40px 0;
+  }
+
+  .statue-main {
+    padding: 32px 0 40px 0;
+  }
+
+  .top-row {
+    display: block;
+  }
+
+  /* the three photos become a row you swipe sideways */
+  .photos {
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    overflow-x: scroll;
+  }
+
+  .photo {
+    width: 72%;
+    flex-shrink: 0;
+  }
+
+  .photo-lower {
+    margin-top: 0;
+  }
+
+  .facts {
+    width: 100%;
+  }
+
+  .legend {
+    margin-top: 40px;
+  }
+
+  .legend-button {
+    flex: 1;
+    padding: 12px 8px;
+  }
+}
