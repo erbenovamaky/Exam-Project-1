@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legend Hunt Prague</title>
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body class="body-font">
+
+  <!-- HEADER: logo + bookmark menu -->
+  <header>
+    <div class="container header-box">
+      <a href="index.html" class="logo heading-font">Legend Hunt Prague</a>
+
+      <!-- only for phones (javascript) -->
+      <button id="menu-button" onclick="toggleMenu()">&#9776;</button>
+
+      <nav id="menu">
+        <a href="index.html" class="bookmark bookmark-home current">Home</a>
+        <a href="vodnik-kabourek.html" class="bookmark bookmark-vodnik">Vodník Kabourek</a>
+        <a href="golem.html" class="bookmark bookmark-golem">Golem</a>
+        <a href="libuse-premysl.html" class="bookmark bookmark-libuse">Libuše and Přemysl</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero dark">
+      <div class="container">
+        <p class="eyebrow">A legend trail for newcomers</p>
+        <h1 class="heading-font title-big">Three legends - one hunt</h1>
+        <p class="intro">Maybe you already walked by a clay-faced stone, a pipe-smoking water goblin or a statue of Prague's famous mythical couple without even realizing it - but there is a story behind each of them.</p>
+        <p class="intro">Legend Hunt Prague is a small guide for newcomers who would like to become closer with the city they live in by learning the legends and folklore Czechs grow up with. Meet three characters, find where they live and discover their story.</p>
+        <p class="ready heading-font">Ready to start the hunt?</p>
+
+        <div class="hero-buttons">
+          <a href="vodnik-kabourek.html" class="button button-amber">Start the hunt</a>
+          <a href="#route" class="button button-outline">See the route</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE THREE STATUES -->
+    <section class="route" id="route">
+      <div class="container">
+        <h2 class="heading-font title-medium">Follow the legends of Prague</h2>
+
+        <div class="route-row">
+
+          <div class="route-card">
+            <a href="vodnik-kabourek.html"><img class="card-photo" src="images/Kabourek1.jpg" alt="Wooden statue of the vodník Kabourek sitting on a dock"></a>
+            <h3 class="heading-font title-small">Vodník Kabourek</h3>
+            <p>Mythic human-like water creature with green skin and hair that keeps drowned souls in mugs on his shelf.</p>
+            <a href="vodnik-kabourek.html" class="read-link">Read the legend</a>
+          </div>
+
+          <!-- dotted line on desktop -->
+          <div class="walk">12 min walk</div>
+          <!-- dotted line on phones -->
+          <div class="trail-step">
+            <div class="dotted"></div>
+            <p>12 min walk</p>
+            <div class="dotted"></div>
+          </div>
+
+          <div class="route-card align-center">
+            <a href="golem.html"><img class="card-photo" src="images/Golem1.jpg" alt="Small stone corner post with a face, known as the Golem"></a>
+            <h3 class="heading-font title-small">Golem</h3>
+            <p>A clay giant who was created by a chief rabbi in order to help people. However, one day he turned against everyone he was supposed to help.</p>
+            <a href="golem.html" class="read-link">Read the legend</a>
+          </div>
+
+          <div class="walk">40 min walk</div>
+          <div class="trail-step">
+            <div class="dotted"></div>
+            <p>40 min walk</p>
+            <div class="dotted"></div>
+          </div>
+
+          <div class="route-card align-right">
+            <a href="libuse-premysl.html"><img class="card-photo" src="images/Libuse1.jpg" alt="Stone statue of Libuše and Přemysl in the Vyšehrad gardens"></a>
+            <h3 class="heading-font title-small">Libuše and Přemysl</h3>
+            <p>A queen gifted with prophecy marries a simple farmer that has very different ways of leading a nation.</p>
+            <a href="libuse-premysl.html" class="read-link">Read the legend</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BROWN BAND -->
+    <section class="brown-band">
+      <div class="container band-box">
+        <div>
+          <h2 class="heading-font title-medium">Three legends, 52 minutes of walking</h2>
+          <p>Start at the water mill on Kampa, then follow the trail to the Old Town and Vyšehrad.</p>
+        </div>
+        <a href="vodnik-kabourek.html" class="button button-amber">Start with Vodník Kabourek</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>A school project about Prague's folklore statues. Sources are listed on each page.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
